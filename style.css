@@ -1,0 +1,230 @@
+/* ================= GLOBAL STYLING ================= */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+
+/* ================= HEADER ================= */
+
+
+.hero-header{
+    background-image: url("bg header.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+    color: white;
+    padding: 20px;
+}
+header{
+    background-image: url("bg header.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 20px;
+
+}
+.logo{
+    width: 120px;
+    height: auto;
+}
+
+
+/* ================= NAVIGATION ================= */
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 900;
+}
+nav{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+nav h2{
+    color: white;
+    font-size: 30px;
+}
+
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+
+nav a:hover{
+    color: #ffd699;
+}
+
+
+
+/* ================= MAIN CONTENT ================= */
+
+main{
+    padding: 40px;
+}
+
+
+
+/* ================= HERO SECTION ================= */
+
+section{
+    margin-bottom: 50px;
+}
+
+background-image
+
+h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #5c3317;
+}
+
+
+h2{
+    margin-bottom: 20px;
+    color: #8b4513;
+}
+
+
+p{
+    margin-bottom: 15px;
+}
+
+
+
+/* ================= BUTTONS ================= */
+
+button{
+    background-color: #8b4513;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+
+button:hover{
+    background-color: #a0522d;
+}
+
+
+
+/* ================= PRODUCT CARDS ================= */
+
+article{
+   background-color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+
+article:hover{
+    transform: translateY(-5px);
+}
+
+
+article img{
+    width: 100%;
+    max-width: 250px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+
+
+/* ================= FORMS ================= */
+
+form{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+
+input,
+textarea,
+select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+textarea{
+    resize: vertical;
+}
+
+
+
+/* ================= FOOTER ================= */
+
+footer{
+    background-color: #8b4513;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media(max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1{
+        font-size: 35px;
+    }
+
+    main{
+        padding: 20px;
+    }
+
+}
